@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-15T04:27:10Z",
+  "updated": "2026-11-29T05:09:55Z",
   "sources": [
     "SOHO Community",
     "SolarNews (AAS)"
@@ -201,6 +201,33 @@
       "end_date": "2027-08-19",
       "location": "Rome, Italy",
       "url": "https://www.iau.org/IAU/Science/Scientific-Meetings/IAUM2027/IAUGA2027.aspx",
+      "source": "SOHO"
+    },
+    {
+      "name": "Magnetic Connectivity Across Solar-Stellar Dynamic Atmospheres",
+      "date_raw": "August 10-12, 2027",
+      "start_date": "2027-08-10",
+      "end_date": "2027-08-12",
+      "location": "",
+      "url": "https://indico.ict.inaf.it/event/3653/",
+      "source": "SOHO"
+    },
+    {
+      "name": "Solar Physics Across Scales: From the Solar Interior to the \nHeliosphere and Stellar Systems",
+      "date_raw": "September 27-October 1,  2027",
+      "start_date": "2027-09-27",
+      "end_date": "2027-10-01",
+      "location": "Hvar, Croatia",
+      "url": "https://oh.geof.unizg.hr/index.php/en/meetings/xixth-hac",
+      "source": "SOHO"
+    },
+    {
+      "name": "DASH",
+      "date_raw": "October 11-15,  2027",
+      "start_date": "2027-10-11",
+      "end_date": "2027-10-15",
+      "location": "/ IHDEA, in Banff Park Lodge, Banff, Alberta, Canada",
+      "url": "https://dash.heliophysics.net",
       "source": "SOHO"
     },
     {
