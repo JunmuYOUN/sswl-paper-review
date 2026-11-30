@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T05:35:18Z",
-  "solo_lon_deg": 38.16,
-  "solo_lat_deg": 4.39,
-  "solo_r_au": 0.8705,
-  "earth_solo_sep_deg": 38.16,
-  "eui_date": "2026-11-29",
+  "updated": "2026-11-30T06:08:14Z",
+  "solo_lon_deg": 37.99,
+  "solo_lat_deg": 4.14,
+  "solo_r_au": 0.8669,
+  "earth_solo_sep_deg": 37.99,
+  "eui_date": "2026-11-30",
   "eui_174": "images/eui_fsi174.png",
   "eui_304": "images/eui_fsi304.png"
 }
